@@ -173,6 +173,9 @@ const CLIENT={
   ['Что подготовить к замеру?','Освободите стену и решите, какая техника будет стоять. Модели можно прислать заранее.']],
  contacts:[['Адрес','Ваш адрес и как пройти'],['Время работы','Ваши часы'],['Телефон','Ваш номер'],['Instagram','Ваша страница']]
 };
+/* Пример под конкретную мастерскую: ?m=Nazvanie&g=almaty. На сайте клиента этот кусок убрать */
+{const q=new URLSearchParams(location.search),m=(q.get('m')||'').replace(/-/g,' ').trim(),g={almaty:'Алматы',astana:'Астана',karaganda:'Караганда'}[q.get('g')];
+ if(/^[\p{L}\d. ]{2,30}$/u.test(m)){CLIENT.name=m;CLIENT.strip='Пример сайта для '+m+'. Фото и цены стоят для образца';document.title=m+': пример сайта';if(g)CLIENT.city=g}}
 </script>
 <script>
 const C=CLIENT,$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
