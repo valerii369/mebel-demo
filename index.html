@@ -2,8 +2,9 @@
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex"><!-- после покупки удалить эту строку -->
-<title>Мебель на заказ по вашим размерам</title>
-<meta name="description" content="Введите размеры стены, посмотрите набросок и отправьте заявку в WhatsApp.">
+<title>Мебель на заказ: работы, цены, контакты</title>
+<meta name="description" content="Кухни, шкафы и гардеробные по вашим размерам. Посмотрите работы и цены, напишите в WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1756906838783-af20777a584c?w=1200&h=630&fit=crop&q=70&fm=jpg">
 <meta name="theme-color" content="#e7e5e5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5480'/%3E%3Cpath d='M9 7h14v18H9zM16 7v18' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,7 +95,7 @@ footer{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:s
 </style></head><body>
 <div class="demo" id="strip"></div>
 <header><div class="brand"><span id="name"></span><small id="city"></small></div><nav aria-label="Разделы"><a href="#catalog">Каталог</a><a href="#build">Конструктор</a><a href="#works">Работы</a><a href="#materials">Материалы</a><a href="#how">Как заказать</a><a href="#contact">Контакты</a></nav><button type="button" class="cta ghost burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Меню"><svg class="ar" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14M3 13h14"/></svg></button><a class="cta" id="hwa" target="_blank" rel="noopener">WhatsApp</a><div class="menu" id="menu"><a href="#catalog">Каталог</a><a href="#build">Конструктор</a><a href="#works">Работы</a><a href="#materials">Материалы</a><a href="#how">Как заказать</a><a href="#contact">Контакты</a></div></header>
-<main><section class="hero"><div class="say"><h1 id="h1"></h1><p id="lead"></p><div class="acts"><a class="cta" href="#build">Собрать мебель</a><a class="cta ghost" href="#works">Наши работы</a></div></div><div class="shot"><img id="hero" fetchpriority="high"></div></section>
+<main><section class="hero"><div class="say"><h1 id="h1"></h1><p id="lead"></p><div class="acts"><a class="cta" href="#works">Наши работы</a><a class="cta ghost" href="#build">Узнать цену</a></div></div><div class="shot"><img id="hero" fetchpriority="high"></div></section>
 <section class="start" aria-label="С чего начать"><div class="quick" id="quick"></div></section>
 <section id="catalog" class="light"><h2>Что мы делаем</h2><p class="lead">Нажмите на раздел: мебель откроется в конструкторе, и вы увидите цену под свой размер.</p><div class="cat" id="cat"></div></section>
 <div class="build" id="build"><div class="stagebox"><div class="stage" id="stage"><svg id="svg" role="img"></svg><button type="button" class="cta ghost peek" id="peek">Заглянуть внутрь</button></div></div>
@@ -120,7 +121,7 @@ const CLIENT={
  instagram:'',
  strip:'Пример сайта. Фото и цены стоят для образца', // после покупки: ''
  title:'Мебель точно по вашей стене',
- text:'Соберите свою на экране, увидите цену и отправьте размеры в WhatsApp.',
+ text:'Кухни, шкафы и гардеробные под ваши размеры. Посмотрите работы и цены, напишите нам в WhatsApp.',
  hero:{src:U+'1756906838783-af20777a584c',alt:'Голубая кухня на заказ: шкафы до потолка, светлая столешница, стеклянный колпак на доске'},
  /* 6 цветов: фон, текст, второй текст, акцент, кнопки, нежный фон выбранного */
  colors_ui:{bg:'#e7e5e5',fg:'#17181a',soft:'#55565b',accent:'#2f5480',btn:'#1d1e21',stage:'#d3d1d1',tint:'#d3dde9'},
